@@ -2,7 +2,7 @@
 
 ## 🌸 About Me
 I’m a Software **QA Engineer**. 
-I have hands-on experience in **manual testing**, **API testing**, as well as working with various testing tools. My goal is to help teams deliver reliable, high-quality, and user-friendly software. Here, I share my web and mobile testing portfolio created through courses and personal projects — feel free to check out my <a href="https://drive.google.com/file/d/1bi06M8tX3Cg-AbhUnnMwOd0v2BYUycIt/view?usp=sharing">resume</a>.</p> Lets find some bugs or maybe even discover some hidden new features!
+I have hands-on experience in **manual testing**, **API testing**, as well as working with various testing tools. My goal is to help teams deliver reliable, high-quality, and user-friendly software. Here, I share my web and mobile testing portfolio created through courses and personal projects — feel free to check out my <a href="[https://drive.google.com/file/d/1bi06M8tX3Cg-AbhUnnMwOd0v2BYUycIt/view?usp=sharing](https://drive.google.com/file/d/1iOKWNANDMdB13fumhybS9_SuCH6fR8-D/view?usp=sharing)">resume</a>.</p> Lets find some bugs or maybe even discover some hidden new features!
 
 ---
 ## 🧰 Tools & Technologies
